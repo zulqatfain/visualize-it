@@ -1,11 +1,13 @@
-import CompanyOverview from "@/components/home/CompanyOverview";
-import Hero from "@/components/home/Hero";
+import CompanyOverviewSection from "@/components/home/CompanyOverviewSection";
+import HeroSection from "@/components/home/HeroSection";
+import ServicesSection from "@/components/services/ServicesSection";
 
 export default function HomePage() {
    return (
       <>
-         <Hero />
-         <CompanyOverview />
+         <HeroSection />
+         <CompanyOverviewSection />
+         <ServicesSection />
       </>
    );
 }
