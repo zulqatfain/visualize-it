@@ -1,6 +1,7 @@
 import CompanyOverviewSection from "@/components/home/CompanyOverviewSection";
 import HeroSection from "@/components/home/HeroSection";
 import ServicesSection from "@/components/services/ServicesSection";
+import StressFreeSection from "@/components/stressfree/StressFreeSection";
 import WhyUsSection from "@/components/whyus/WhyUsSection";
 
 export default function HomePage() {
@@ -10,6 +11,7 @@ export default function HomePage() {
          <CompanyOverviewSection />
          <ServicesSection />
          <WhyUsSection />
+         <StressFreeSection />
       </>
    );
 }
