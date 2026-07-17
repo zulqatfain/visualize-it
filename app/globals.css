@@ -48,82 +48,169 @@ body {
     square-scale 6s linear infinite,
     square-rotate 3.8s linear infinite,
     square-fade 6s linear infinite;
+
+  --animate-slide-bg1: slide 7s ease-in-out alternate infinite;
+  --animate-slide-bg2: slide 8s ease-in-out alternate-reverse infinite;
+  --animate-slide-bg3: slide 9s ease-in-out alternate infinite;
+
+
+
+
+
+
+
+
+
+
+
+
+  @keyframes pulse-ring {
+    0% {
+      width: 24px;
+      height: 24px;
+      opacity: 0.41;
+    }
+
+    100% {
+      width: 240px;
+      height: 240px;
+      opacity: 0;
+    }
+  }
+
+  @keyframes boxanimate {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+      border-radius: 0;
+    }
+
+    100% {
+      transform: translateY(calc(100vh + 300px)) rotate(720deg);
+      opacity: 0;
+      border-radius: 50%;
+    }
+  }
+
+  @keyframes move {
+    from {
+      transform: translateY(calc(100vh + 300px));
+      opacity: 0;
+      border-radius: 50%;
+    }
+
+    to {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+      border-radius: 0;
+    }
+  }
+
+
+
+
+  @keyframes dots-small {
+    from {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2);
+    }
+
+    to {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
+    }
+  }
+
+  @keyframes dots-medium {
+    from {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2);
+    }
+
+    to {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
+    }
+  }
+
+  @keyframes dots-large {
+    from {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2);
+    }
+
+    to {
+      background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  @keyframes square-full {
+    0% {
+      transform: scale(0) rotate(0deg);
+      opacity: 1;
+    }
+
+    10% {
+      opacity: 1;
+    }
+
+    20% {
+      opacity: 0.8;
+    }
+
+    35% {
+      opacity: 0.5;
+    }
+
+    50% {
+      opacity: 0.4;
+    }
+
+    65% {
+      opacity: 0.3;
+    }
+
+    80% {
+      opacity: 0.2;
+    }
+
+    90% {
+      opacity: 0.08;
+    }
+
+    100% {
+      transform: scale(2.1) rotate(960deg);
+      opacity: 0;
+    }
+  }
+
+
+
+
+  @keyframes slide {
+    0% {
+      transform: translateX(-25%);
+    }
+
+    100% {
+      transform: translateX(25%);
+    }
+  }
 }
 
-@keyframes pulse-ring {
-  0% {
-    width: 24px;
-    height: 24px;
-    opacity: 0.41;
-  }
 
-  100% {
-    width: 240px;
-    height: 240px;
-    opacity: 0;
-  }
-}
-
-@keyframes boxanimate {
-  0% {
-    transform: translateY(0) rotate(0deg);
-    opacity: 1;
-    border-radius: 0;
-  }
-
-  100% {
-    transform: translateY(calc(100vh + 300px)) rotate(720deg);
-    opacity: 0;
-    border-radius: 50%;
-  }
-}
-
-@keyframes move {
-  from {
-    transform: translateY(calc(100vh + 300px));
-    opacity: 0;
-    border-radius: 50%;
-  }
-
-  to {
-    transform: translateY(0) rotate(0deg);
-    opacity: 1;
-    border-radius: 0;
-  }
-}
-
-
-
-
-@keyframes dots-small {
-  from {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2);
-  }
-
-  to {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
-  }
-}
-
-@keyframes dots-medium {
-  from {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2);
-  }
-
-  to {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
-  }
-}
-
-@keyframes dots-large {
-  from {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2);
-  }
-
-  to {
-    background-position: var(--offset-x) calc(var(--row-gap) / 2 - var(--row-gap));
-  }
-}
 
 
 
@@ -157,46 +244,6 @@ body {
 
 
   100% {
-    opacity: 0;
-  }
-}
-
-@keyframes square-full {
-  0% {
-    transform: scale(0) rotate(0deg);
-    opacity: 1;
-  }
-
-  10% {
-    opacity: 1;
-  }
-
-  20% {
-    opacity: 0.8;
-  }
-
-  35% {
-    opacity: 0.5;
-  }
-
-  50% {
-    opacity: 0.4;
-  }
-
-  65% {
-    opacity: 0.3;
-  }
-
-  80% {
-    opacity: 0.2;
-  }
-
-  90% {
-    opacity: 0.08;
-  }
-
-  100% {
-    transform: scale(2.1) rotate(960deg);
     opacity: 0;
   }
 }
