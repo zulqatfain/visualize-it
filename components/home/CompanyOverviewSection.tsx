@@ -111,7 +111,7 @@ export default function CompanyOverviewSection() {
          {/* Content */}
          <div className="relative z-10 mx-auto flex max-w-7xl px-8 pt-16 gap-6">
             {/* Left Content */}
-            <div className="w-1/2">
+            <div className="basis-1/2">
                <h2 className="font-space text-[42px] font-bold leading-12 text-white">
                   Accelerating Business Growth with Tailored IT Solutions
                </h2>
@@ -132,7 +132,7 @@ export default function CompanyOverviewSection() {
             <div
                className="
     relative
-    w-1/2
+    basis-1/2
     before:content-['']
     before:absolute
     before:left-[-15px]
