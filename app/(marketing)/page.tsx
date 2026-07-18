@@ -4,6 +4,7 @@ import HeroSection from "@/components/HeroSection/HeroSection";
 import ServicesSection from "@/components/ServicesSection/ServicesSection";
 import StressFreeSection from "@/components/StressFreeSection/StressFreeSection";
 import WhyUsSection from "@/components/WhyUsSection/WhyUsSection";
+import Footer from "@/components/Footer/Footer";
 
 export default function HomePage() {
    return (
@@ -16,6 +17,8 @@ export default function HomePage() {
             <StressFreeSection />
             <CTASection />
          </main>
+
+         <Footer />
       </>
    );
 }

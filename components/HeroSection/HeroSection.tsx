@@ -4,13 +4,7 @@ export default function HeroSection() {
    return (
       <section className="relative w-full min-h-screen overflow-hidden">
          {/* Background */}
-         <Image
-            src="/images/banner-bg1.webp"
-            alt=""
-            fill
-            priority
-            className="object-cover object-bottom"
-         />
+         <Image src="/images/banner-bg1.webp" alt="" fill priority className="object-cover object-bottom" />
 
          {/* Overlay */}
          <div className="absolute inset-0 bg-[#05383d]/90" />
@@ -18,18 +12,15 @@ export default function HeroSection() {
          {/* Content */}
          <div className="relative max-w-7xl px-8  mx-auto z-10 mt-44 flex items-center ">
             <div className="max-w-5xl">
-               <p className="font-space mb-3 text-4xl font-bold text-white md:text-[40px]">
-                  Enhance The
-               </p>
+               <div className="text wow animate__animated animate__fadeInLeft">
+                  <p className="font-space mb-3 text-4xl font-bold text-white md:text-[40px]">Enhance The</p>
 
-               <h1 className="text-5xl font-space font-bold leading-19 text-white md:text-[65px] mb-12">
-                  <span className="text-[#17B6F2]">
-                     Security And Resilience
-                  </span>
-                  <br />
-                  Of Your <span className="text-[#17B6F2]">Business</span> IT
-                  With Our Bespoke Solutions
-               </h1>
+                  <h1 className="text-5xl font-space font-bold leading-19 text-white md:text-[65px] mb-12">
+                     <span className="text-[#17B6F2]">Security And Resilience</span>
+                     <br />
+                     Of Your <span className="text-[#17B6F2]">Business</span> IT With Our Bespoke Solutions
+                  </h1>
+               </div>
 
                <button
                   className="
@@ -63,7 +54,7 @@ export default function HeroSection() {
 
     active:scale-95
 
-    
+    wow animate__animated animate__fadeInLeft
   ">
                   {/* Outer glowing border */}
                   <span

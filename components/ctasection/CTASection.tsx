@@ -12,13 +12,13 @@ export default function CTASection() {
          <div className="wrapper max-w-[1300px] px-1 mx-auto flex justify-center flex-col min-h-[582px]">
             <div className="card bg-[#04383DE6] min-h-[384] w-full rounded-md relative flex align-items: stretch relative z-10">
                <div className="basis-7/12 p-10 pe-30">
-                  <h2 className="font-space text-white text-[42px] font-bold leading-13 capitalize mb-1">
+                  <h2 className="font-space text-white text-[42px] font-bold leading-13 capitalize mb-1 wow animate__animated animate__fadeInRight">
                      Elevate your <span className="text-[#29abe2]">business</span> with custom IT solutions
                   </h2>
 
-                  <p className="font-dosis text-white text-lg mb-6">Ready to transform your business with strategic IT consulting, bespoke software, and robust infrastructure support? Connect with Visualize IT Services today. Let's craft a future where your operations are streamlined, productivity is enhanced, and growth is accelerated. Your journey towards innovative IT solutions starts here.</p>
+                  <p className="font-dosis text-white text-lg mb-6 wow animate__animated animate__fadeInUp">Ready to transform your business with strategic IT consulting, bespoke software, and robust infrastructure support? Connect with Visualize IT Services today. Let's craft a future where your operations are streamlined, productivity is enhanced, and growth is accelerated. Your journey towards innovative IT solutions starts here.</p>
 
-                  <button className="group relative inline-flex items-center justify-center overflow-visible rounded-full bg-[linear-gradient(250deg,#29ABE2_0%,#00A99D_100%)] px-12 py-3 font-dosis text-base font-semibold text-white shadow-[0_10px_30px_rgba(0,169,157,.35)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(0,169,157,.45)] active:scale-95">
+                  <button className="group relative inline-flex items-center justify-center overflow-visible rounded-full bg-[linear-gradient(250deg,#29ABE2_0%,#00A99D_100%)] px-12 py-3 font-dosis text-base font-semibold text-white shadow-[0_10px_30px_rgba(0,169,157,.35)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(0,169,157,.45)] active:scale-95 wow animate__animated animate__fadeInUp">
                      {/* Outer glowing border */}
                      <span className="absolute rounded-full border-2 border-cyan-300/60 opacity-0 shadow-[0_0_30px_rgba(41,171,226,.45)] transition-opacity duration-300 group-hover:opacity-100" />
 
@@ -31,8 +31,8 @@ export default function CTASection() {
                      <span className="relative z-10">Connect Now</span>
                   </button>
                </div>
-               <div className="basis-5/12 relative [clip-path:polygon(18%_0%,100%_0,100%_100%,0_100%)]">
-                  <Image src="/images/cta-bg1.webp" alt="Business meeting" fill className="object-cover object-right" />
+               <div className="basis-5/12 relative [clip-path:polygon(18%_0%,100%_0,100%_100%,0_100%)] ">
+                  <Image src="/images/cta-bg1.webp" alt="Business meeting" fill className="object-cover object-right wow animate__animated animate__zoomInLeft" />
                </div>
                {/* Image bg on the far right */}
             </div>

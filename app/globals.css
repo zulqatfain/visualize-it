@@ -18,6 +18,12 @@ body {
   font-family: var(--font-space-grotesk);
 }
 
+@utility font-dosis {
+  font-family: var(--font-dosis), sans-serif;
+  letter-spacing: 0.06em;
+  /* same as tracking-widessr */
+}
+
 @theme {
 
   /* Font Themes */
@@ -39,7 +45,7 @@ body {
   --animate-move: move 6.4s linear infinite;
 
   --animate-dots-small: dots-small 6.2s linear infinite;
-  --animate-dots-medium: dots-medium 2.4s linear infinite;
+  --animate-dots-medium: dots-medium 3.2s linear infinite;
   --animate-dots-large: dots-large 1.55s linear infinite;
 
   --animate-square-full: square-full 8s ease-in forwards infinite;
@@ -56,7 +62,7 @@ body {
 
 
 
-
+  /* asdaswdad */
 
 
 

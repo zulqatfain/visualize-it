@@ -26,37 +26,26 @@ export default function CompanyOverviewSection() {
             <div className="absolute inset-0 [--columns:10] [--row-gap:120px] [--dot-size:1.2px] [--offset-x:10px] [background-image:radial-gradient(circle,rgba(255,255,255,0.25)_0_calc(var(--dot-size)-0.5px),transparent_var(--dot-size))] [background-size:calc(100%/var(--columns))_var(--row-gap)] [background-position:calc(((100%/var(--columns))/2))_calc(var(--row-gap)/2)] animate-dots-small" />
 
             {/* Medium */}
-            <div className="absolute inset-0 [--columns:10] [--row-gap:120px] [--dot-size:2px] [--offset-x:-45px] [background-image:radial-gradient(circle,rgba(255,255,255,0.25)_0_calc(var(--dot-size)-0.5px),transparent_var(--dot-size))] [background-size:calc(100%/var(--columns))_var(--row-gap)] [background-position:calc(((100%/var(--columns))/2))_calc(var(--row-gap)/2)] animate-dots-medium" />
+            <div className="absolute inset-0 [--columns:11] [--row-gap:120px] [--dot-size:2px] [--offset-x:-32px] [background-image:radial-gradient(circle,rgba(255,255,255,0.25)_0_calc(var(--dot-size)-0.5px),transparent_var(--dot-size))] [background-size:calc(100%/var(--columns))_var(--row-gap)] [background-position:calc(((100%/var(--columns))/2))_calc(var(--row-gap)/2)] animate-dots-medium" />
 
             {/* Large */}
-            <div className="absolute inset-0 [--columns:10] [--row-gap:120px] [--dot-size:2.2px] [--offset-x:30px] [background-image:radial-gradient(circle,rgba(255,255,255,0.25)_0_calc(var(--dot-size)-0.5px),transparent_var(--dot-size))] [background-size:calc(100%/var(--columns))_var(--row-gap)] [background-position:calc(((100%/var(--columns))/2))_calc(var(--row-gap)/2)] animate-dots-large" />
+            <div className="absolute inset-0 [--columns:10] [--row-gap:120px] [--dot-size:2.4px] [--offset-x:30px] [background-image:radial-gradient(circle,rgba(255,255,255,0.25)_0_calc(var(--dot-size)-0.5px),transparent_var(--dot-size))] [background-size:calc(100%/var(--columns))_var(--row-gap)] [background-position:calc(((100%/var(--columns))/2))_calc(var(--row-gap)/2)] animate-dots-large" />
          </div>
 
          {/* Content */}
          <div className="relative z-10 mx-auto flex max-w-7xl gap-6 px-8 pt-16">
             {/* Left Content */}
             <div className="basis-1/2">
-               <h2 className="font-space text-[42px] leading-12 font-bold text-white">
-                  Accelerating Business Growth with Tailored IT Solutions
-               </h2>
+               <h2 className="font-space text-[42px] leading-12 font-bold text-white wow animate__animated animate__fadeInLeft">Accelerating Business Growth with Tailored IT Solutions</h2>
 
-               <p className="mt-8 pe-3 font-dosis text-lg text-white">
-                  At Visualize IT Services, we're dedicated to propelling your business into the future with strategic IT consulting,
-                  bespoke software solutions, and robust infrastructure support. Our mission is to tailor comprehensive IT solutions that
-                  streamline operations, significantly enhance productivity, and drive successful business growth. Leveraging our vast
-                  expertise, we craft seamless IT systems designed to meet the evolving demands of any industry or sector.
-               </p>
+               <p className="mt-8 pe-3 font-dosis text-lg text-white wow animate__animated animate__fadeInUp">At Visualize IT Services, we're dedicated to propelling your business into the future with strategic IT consulting, bespoke software solutions, and robust infrastructure support. Our mission is to tailor comprehensive IT solutions that streamline operations, significantly enhance productivity, and drive successful business growth. Leveraging our vast expertise, we craft seamless IT systems designed to meet the evolving demands of any industry or sector.</p>
             </div>
 
             {/* Right Image */}
-            <div className="relative basis-1/2 before:absolute before:bottom-[-30px] before:left-[-15px] before:-z-10 before:block before:h-full before:w-full before:rounded-[5px] before:bg-[url('/images/bg-service3.webp')] before:bg-[length:10px] before:bg-[position:0%_0%] before:bg-repeat before:content-['']">
-               <Image
-                  src="/images/accelerating-business.webp"
-                  alt="Business meeting"
-                  width={750}
-                  height={520}
-                  className="rounded-lg object-cover brightness-[70%] shadow-[0px_20px_25px_-10px_rgba(0,0,0,0.8)]"
-               />
+            <div className="relative basis-1/2 before:absolute before:bottom-[-30px] before:left-[-15px] before:-z-10 before:block before:h-full before:w-full before:rounded-[5px] before:bg-[url('/images/bg-service3.webp')] before:bg-[length:10px] before:bg-[position:0%_0%] before:bg-repeat before:content-[''] ">
+               <div className="img-cover wow animate__animated animate__fadeInUp">
+                  <Image src="/images/accelerating-business.webp" alt="Business meeting" width={750} height={520} className="rounded-lg object-cover brightness-[70%] shadow-[0px_20px_25px_-10px_rgba(0,0,0,0.8)]" />
+               </div>
             </div>
          </div>
       </section>
