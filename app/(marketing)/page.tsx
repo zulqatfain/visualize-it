@@ -5,20 +5,17 @@ import ServicesSection from "@/components/ServicesSection/ServicesSection";
 import StressFreeSection from "@/components/StressFreeSection/StressFreeSection";
 import WhyUsSection from "@/components/WhyUsSection/WhyUsSection";
 import Footer from "@/components/Footer/Footer";
+import Navbar from "@/components/Header/Navbar";
 
 export default function HomePage() {
    return (
       <>
-         <main>
-            <HeroSection />
-            <CompanyOverviewSection />
-            <ServicesSection />
-            <WhyUsSection />
-            <StressFreeSection />
-            <CTASection />
-         </main>
-
-         <Footer />
+         <HeroSection />
+         <CompanyOverviewSection />
+         <ServicesSection />
+         <WhyUsSection />
+         <StressFreeSection />
+         <CTASection />
       </>
    );
 }
