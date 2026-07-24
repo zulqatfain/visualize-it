@@ -98,7 +98,7 @@ export default function Navbar() {
                               </div>
 
                               <div className="nav-link-bottom">
-                                 <p className={`max-w-[180px] mt-auto text-white/90 transition-all duration-800 ease-out ${showDescription ? "translate-y-[-24px] opacity-100" : "translate-y-0 opacity-0"}`}>{item.description}</p>
+                                 <p className={`max-w-[180px] mt-auto text-white/90 transition-all pt-6 duration-800 ease-out ${showDescription ? "translate-y-[-24px] opacity-100" : "translate-y-0 opacity-0"}`}>{item.description}</p>
                               </div>
                            </div>
                         </Link>
