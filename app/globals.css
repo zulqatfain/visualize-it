@@ -24,6 +24,26 @@ body {
   /* same as tracking-widessr */
 }
 
+
+
+
+.animate__rotateInDownLeft {
+  -webkit-animation-name: rotateInDownLeft;
+  animation-name: rotateInDownLeft;
+  -webkit-transform-origin: left bottom;
+  transform-origin: left bottom;
+}
+
+
+
+
+
+
+
+
+
+
+
 @theme {
 
   /* Font Themes */
@@ -59,7 +79,7 @@ body {
   --animate-slide-bg2: slide 8s ease-in-out alternate-reverse infinite;
   --animate-slide-bg3: slide 9s ease-in-out alternate infinite;
 
-
+  --animate-bg-scroll: bg-scroll 10s linear infinite;
 
 
   /* asdaswdad */
@@ -147,6 +167,18 @@ body {
 
 
 
+  @keyframes bg-scroll {
+    from {
+      background-position-x: 0;
+    }
+
+    to {
+      background-position-x: 910px;
+    }
+  }
+
+
+
 
 
 
@@ -215,6 +247,8 @@ body {
     }
   }
 }
+
+
 
 
 

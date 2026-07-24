@@ -58,9 +58,11 @@ export default function Navbar() {
             <div className={`menu-section bg-[#04383D] flex flex-col items-center w-full overflow-hidden fixed inset-0 transition-[height] duration-600 ease-out px-[15px] ${isOpen ? "h-full" : "h-0"}`}>
                <div className="menu-section-top max-w-7xl w-full px-8 py-4">
                   {/* Nav Logo */}
-                  <Link href="/" onClick={() => setIsOpen(false)} className={`z-[51] transition-transform duration-[600ms] delay-[100ms] ${isOpen ? "translate-y-0" : "-translate-y-[200px]"}`}>
-                     <Image src="/images/logo.png" alt="Visualize IT" width={200} height={60} priority />
-                  </Link>
+                  <div className={`z-[51] transition-transform duration-[600ms] delay-[100ms] ${isOpen ? "translate-y-0" : "-translate-y-[200px]"}`}>
+                     <Link href="/" onClick={() => setIsOpen(false)}>
+                        <Image src="/images/logo.png" alt="Visualize IT" width={200} height={60} priority />
+                     </Link>
+                  </div>
                </div>
 
                <div className={`nav-links w-full flex h-[calc(100%_-_110px)] mt-1 duration-[1000ms] ease-in-out transition-opacity relative ${isOpen ? "opacity-100" : "opacity-0"}`}>

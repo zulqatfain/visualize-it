@@ -1,4 +1,4 @@
-import ServiceCard from "@/components/ServicesSection/ServiceCard";
+import ServiceCard from "@/components/HomePage/ServicesSection/ServiceCard";
 import { services } from "@/data/services/services";
 
 export default function ServicesSection() {
