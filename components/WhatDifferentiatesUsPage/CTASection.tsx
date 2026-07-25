@@ -48,7 +48,7 @@ export default function CTASection() {
       <CTASectionUI
          title={
             <>
-               Shape Your <span className="text-[#29abe2]">Future</span> with Us
+               Shape Your <span className="text-[#29abe2]">Future</span> With Us
             </>
          }
          description="Ready to lead your industry with cutting-edge IT solutions tailored just for you? Let's craft the future together. Connect with us today to start your journey of innovation, adaptation, and unparalleled success."

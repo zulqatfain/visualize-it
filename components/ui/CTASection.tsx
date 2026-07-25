@@ -9,6 +9,7 @@ type CTASectionProps = {
    contentWidth?: string;
    imageWidth?: string;
    minHeight?: string;
+   // sectionHeight?: string;
 };
 
 export default function CTASection({ title, description, buttonText = "Connect Now", image = "/images/cta-bg1.webp", contentWidth = "w-6/9", imageWidth = "w-3/9", minHeight = "min-h-[280px]" }: CTASectionProps) {
@@ -20,7 +21,7 @@ export default function CTASection({ title, description, buttonText = "Connect N
             <div className="absolute top-0 bottom-0 -left-1/2 -right-1/2 -z-11 opacity-50 bg-[linear-gradient(-60deg,rgb(4,56,61)_50%,rgb(0,169,157)_50%)] animate-slide-bg3" />
          </div>
 
-         <div className="wrapper mx-auto flex min-h-[582px] max-w-[1300px] flex-col justify-center px-1">
+         <div className={`wrapper mx-auto flex py-[100px] max-w-[1300px] flex-col justify-center px-1`}>
             <div className={`card bg-[#04383DE6] ${minHeight} overflow-hidden w-full rounded-md relative flex z-10`}>
                <div className={`${contentWidth} p-10 pe-30`}>
                   <h2 className="font-space mb-1 text-[42px] leading-13 font-bold capitalize text-white wow animate__animated animate__fadeInRight">{title}</h2>

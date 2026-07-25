@@ -80,6 +80,7 @@ body {
   --animate-slide-bg3: slide 9s ease-in-out alternate infinite;
 
   --animate-bg-scroll: bg-scroll 10s linear infinite;
+  --animate-bg-scroll-big: bg-scroll-big 80s linear infinite;
 
 
   /* asdaswdad */
@@ -178,6 +179,16 @@ body {
   }
 
 
+
+  @keyframes bg-scroll-big {
+    from {
+      background-position-x: 0;
+    }
+
+    to {
+      background-position-x: 3300px;
+    }
+  }
 
 
 

@@ -56,6 +56,7 @@ export default function CTASection() {
          contentWidth="w-7/12"
          imageWidth="w-5/12"
          minHeight="min-h-[384px]"
+         // sectionHeight="min-h-[584px]"
       />
    );
 }

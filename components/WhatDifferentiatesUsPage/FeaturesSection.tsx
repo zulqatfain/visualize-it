@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function FeaturesSection() {
    return (
       <section
-         className="features-section py-[100px] relative min-h-[675px] bg-[url('/images/about-us-bg.webp')] animate-bg-scroll bg-[length:910px_auto] bg-repeat-x
+         className="features-section py-[100px] overflow-hidden relative min-h-[675px] bg-[url('/images/about-us-bg.webp')] animate-bg-scroll bg-[length:910px_auto] bg-repeat-x
 bg-[position:0_0]">
          {/* BLUE OVERLAY */}
          <div className="absolute inset-0 bg-[#04383D] opacity-90" />
