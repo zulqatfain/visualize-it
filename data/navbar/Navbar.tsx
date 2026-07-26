@@ -20,19 +20,19 @@ export const navItems = [
    {
       number: "4",
       title: "IT Consulting",
-      href: "/services/it-consulting",
+      href: "/it-consulting",
       description: "Strategic IT consulting that unlocks potential with tailored advice, laying the groundwork for transformative solutions and business success.",
    },
    {
       number: "5",
       title: "Infrastructure Support",
-      href: "/services/infrastructure-support",
+      href: "/infrastructure-support",
       description: "Proactive infrastructure support ensures seamless operations, with services tailored to maintain, secure, and optimize your business processes.",
    },
    {
       number: "6",
       title: "Bespoke Software Development",
-      href: "/services/bespoke-software-development",
+      href: "/bespoke-software-development",
       description: "Custom software solutions designed to meet unique business challenges, enhancing workflows and providing a competitive edge with tailored applications.",
    },
    {
