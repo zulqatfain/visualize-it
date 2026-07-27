@@ -38,7 +38,7 @@ export const navItems = [
    {
       number: "7",
       title: "Connect",
-      href: "/contact",
+      href: "/connect",
       description: "Elevate your IT with Visualize IT. Contact us to start your journey toward optimized, innovative IT solutions today.",
    },
 ];
