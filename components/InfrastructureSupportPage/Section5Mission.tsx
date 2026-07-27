@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { FaRegCircleCheck } from "react-icons/fa6";
 
-export default function SustainingExcellenceSection() {
+export default function Section5Mission() {
    return (
       <section
          className="min-h-[800] bg-[#10292b] relative py-[100] overflow-hidden

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function FeaturesSection() {
+export default function Section3Features() {
    return (
       <section
          className="features-section py-[100px] overflow-hidden relative min-h-[675px] bg-[url('/images/about-us-bg.webp')] animate-bg-scroll bg-[length:910px_auto] bg-repeat-x

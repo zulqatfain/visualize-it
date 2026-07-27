@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function OurMissionAndVisionSection() {
+export default function Section2Mission() {
    return (
       <section className="mission-section min-h-[795px] relative bg-[#d5fefd] overflow-hidden">
          {/* BG */}

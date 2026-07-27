@@ -33,7 +33,7 @@
 
 import BannerSectionUI from "@/components/ui/BannerSection";
 
-export default function BannerSection() {
+export default function Section1Banner() {
    return (
       <BannerSectionUI
          title={

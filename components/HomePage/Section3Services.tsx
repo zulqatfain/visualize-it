@@ -1,7 +1,7 @@
 import ServiceCard from "@/components/HomePage/ServiceCard";
 import { services } from "@/data/services/services";
 
-export default function ServicesSection() {
+export default function Section3Services() {
    const animations = ["animate__fadeInLeft", "animate__fadeInUp", "animate__fadeInRight"];
 
    return (

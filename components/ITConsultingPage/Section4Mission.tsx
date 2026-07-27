@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { FaRegCircleCheck } from "react-icons/fa6";
 
-export default function OutcomeSection() {
+export default function Section4Mission() {
    return (
       <section className="bg-[#04383D]">
          <div className="max-w-7xl px-8 mx-auto h-[575px]">

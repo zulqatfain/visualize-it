@@ -3,7 +3,7 @@ import { FaCheck } from "react-icons/fa6";
 import { features } from "@/data/whyus/features";
 import Feature from "./Feature";
 
-export default function WhyUsSection() {
+export default function Section4AboutUs() {
    return (
       <section className="bg-[linear-gradient(to_right_top,_#d5fefd_25%,_#e0fdff,_#ffffff,_#ffffff,_#ffffff)] pb-26 pt-40 overflow-hidden">
          <div className="mx-auto flex max-w-7xl flex-col items-center gap-16 px-6 lg:flex-row">

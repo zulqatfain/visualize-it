@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function CompanyOverviewSection() {
+export default function Section2Overview() {
    return (
       <section className="relative overflow-hidden bg-[#00a99d] pt-24 pb-34 [background-image:radial-gradient(at_left_bottom,rgba(0,169,157,0.4)_10%,rgba(4,56,61,0)_40%),linear-gradient(rgba(0,169,157,0.25),rgba(4,56,61,0.4)),linear-gradient(135deg,rgb(0,169,157),rgb(0,169,157))]">
          {/* Grid Overlay */}

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function StressFreeSection() {
+export default function Section5Mission() {
    return (
       <section className="relative min-h-[400px] overflow-hidden bg-[linear-gradient(to_right_top,_#29abe2,_#04383d)]">
          {/* Image bg on the far right */}

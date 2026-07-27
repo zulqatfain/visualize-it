@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function HeroSection() {
+export default function Section1Hero() {
    return (
       <section className="relative w-full min-h-screen overflow-hidden">
          {/* Background */}

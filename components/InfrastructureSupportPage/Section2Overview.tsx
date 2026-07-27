@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function UnparalleledSection() {
+export default function Section2Overview() {
    return (
       <section className="bg-[#9BF1F9] min-h-[1002px] py-[100px]">
          <div className="width-wrapper max-w-7xl px-8 mx-auto">

@@ -1,6 +1,6 @@
 import { FaRegCircleCheck } from "react-icons/fa6";
 
-export default function NavigatingChangeSection() {
+export default function Section3Solutions() {
    return (
       <section className="bg-[#04383D] min-h-[466px] py-[100px] relative">
          <img src="/images/bg-infrastructure-support.webp" alt="background infrastructure support" className="w-[100px] h-auto object-contain absolute right-0 top-0 rotate-180 opacity-50" />

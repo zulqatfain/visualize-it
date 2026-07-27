@@ -1,19 +1,19 @@
-import CTASection from "@/components/HomePage/CTASection";
-import CompanyOverviewSection from "@/components/HomePage/CompanyOverviewSection";
-import HeroSection from "@/components/HomePage/HeroSection";
-import ServicesSection from "@/components/HomePage/ServicesSection";
-import StressFreeSection from "@/components/HomePage/StressFreeSection";
-import WhyUsSection from "@/components/HomePage/WhyUsSection";
+import Section6CTA from "@/components/HomePage/Section6CTA";
+import Section2Overview from "@/components/HomePage/Section2Overview";
+import Section1Hero from "@/components/HomePage/Section1Hero";
+import Section3Services from "@/components/HomePage/Section3Services";
+import Section4AboutUs from "@/components/HomePage/Section4AboutUs";
+import Section5Mission from "@/components/HomePage/Section5Mission";
 
 export default function HomePage() {
    return (
       <>
-         <HeroSection />
-         <CompanyOverviewSection />
-         <ServicesSection />
-         <WhyUsSection />
-         <StressFreeSection />
-         <CTASection />
+         <Section1Hero />
+         <Section2Overview />
+         <Section3Services />
+         <Section4AboutUs />
+         <Section5Mission />
+         <Section6CTA />
       </>
    );
 }

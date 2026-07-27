@@ -1,11 +1,11 @@
 import BannerSectionUI from "@/components/ui/BannerSection";
 
-export default function BannerSection() {
+export default function Section1Banner() {
    return (
       <BannerSectionUI
          title={
             <>
-               IT <span className="text-[#29abe2]">Consulting</span>
+               Our <span className="text-[#29abe2]">Services</span> Slate
             </>
          }
       />

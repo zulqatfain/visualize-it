@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function FeaturesSection() {
+export default function Section3Features() {
    return (
       <section
          className="bg-[url('/images/section-bg.webp')] bg-top-center bg-contain py-[100px] overflow-hidden

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function ElevateBusinessSection() {
+export default function Section2Overview() {
    return (
       <section className="bg-[#29abe2] min-h-[1124px] bg-[url('/images/banner-bg3.webp')] bg-cover bg-left relative py-[100px] overflow-hidden">
          {/* Box Animations */}

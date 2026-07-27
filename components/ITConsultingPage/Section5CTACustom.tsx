@@ -1,6 +1,6 @@
 import CTASectionUI from "@/components/ui/CTASectionCustom";
 
-export default function CTASectionCustom() {
+export default function Section5CTACustom() {
    return (
       <CTASectionUI
          title={

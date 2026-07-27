@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { FaRegCircleCheck } from "react-icons/fa6";
 
-export default function FeaturesSection() {
+export default function Section4Features() {
    return (
       <section className="relative py-[100px] overflow-hidden bg-[#1a9d94] bg-[url('/images/cta-grid.svg')] bg-cover bg-center">
          <div className={`width-wrapper max-w-7xl mx-auto px-8 text-white flex flex-col gap-y-25`}>

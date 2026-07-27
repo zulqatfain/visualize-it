@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function EmpowerBusinessSection() {
+export default function Section2Overview() {
    return (
       <section
          className="bg-[#12ABB3] py-[100px] overflow-hidden relative

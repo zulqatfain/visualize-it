@@ -43,7 +43,7 @@
 
 import CTASectionUI from "@/components/ui/CTASection";
 
-export default function CTASection() {
+export default function Section6CTA() {
    return (
       <CTASectionUI
          title={
