@@ -3,7 +3,7 @@ import CTASection from "@/components/ServicesPage/CTASection";
 import ElevateBusinessSection from "@/components/ServicesPage/ElevateBusinessSection";
 import FeaturesSection from "@/components/ServicesPage/FeaturesSection";
 
-export default function WhatDifferentiatesUsPage() {
+export default function ServicesPage() {
    return (
       <>
          <BannerSection />
