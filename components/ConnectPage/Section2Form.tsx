@@ -1,7 +1,7 @@
 "use client";
 
-import { Turnstile } from "@marsidev/react-turnstile";
 import Image from "next/image";
+import TestCaptcha from "@/components/ConnectPage/TestCaptcha";
 
 export default function Section2Form() {
    return (
@@ -68,6 +68,8 @@ export default function Section2Form() {
                         <input type="text" name="_honey" style={{ display: "none" }} tabIndex={-1} autoComplete="off" />
 
                         <input type="hidden" name="_subject" value="Visualize It Services - Contact Form" />
+
+                        <TestCaptcha />
 
                         <button type="submit" className="group wow animate__animated animate__fadeInUp relative inline-flex items-center justify-center overflow-hidden rounded-full bg-[linear-gradient(250deg,#29ABE2_0%,#00A99D_100%)] px-12 py-3 font-dosis text-base font-semibold text-white shadow-[0_10px_30px_rgba(0,169,157,.35)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(0,169,157,.45)] active:scale-95">
                            <span className="absolute rounded-full  border-cyan-300/60 opacity-0 shadow-[0_0_30px_rgba(41,171,226,.45)] transition-opacity duration-300 group-hover:opacity-100" />
