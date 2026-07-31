@@ -1,7 +1,19 @@
-export default function MarketingPage() {
+import Section6CTA from "@/components/HomePage/Section6CTA";
+import Section2Overview from "@/components/HomePage/Section2Overview";
+import Section1Hero from "@/components/HomePage/Section1Hero";
+import Section3Services from "@/components/HomePage/Section3Services";
+import Section4AboutUs from "@/components/HomePage/Section4AboutUs";
+import Section5Mission from "@/components/HomePage/Section5Mission";
+
+export default function HomePage() {
    return (
-      <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-         <h1 className="text-3xl font-bold">Welcome to Marketing Homepage</h1>
-      </div>
+      <>
+         <Section1Hero />
+         <Section2Overview />
+         <Section3Services />
+         <Section4AboutUs />
+         <Section5Mission />
+         <Section6CTA />
+      </>
    );
 }
